@@ -26,7 +26,9 @@ public class invalidLogin {
 		driver.findElement(By.id("password")).sendKeys("secret_sauce");
 		driver.findElement(By.id("login-button")).click();
 		
-				//Wait for the error message element to appear
+		
+		
+		//Wait for the error message element to appear
 		
 		WebDriverWait wait = new WebDriverWait(driver, 10);
         WebElement errorMsg = wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector("h3[data-test='error']")));
