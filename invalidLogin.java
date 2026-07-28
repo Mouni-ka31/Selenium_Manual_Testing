@@ -26,16 +26,7 @@ public class invalidLogin {
 		driver.findElement(By.id("password")).sendKeys("secret_sauce");
 		driver.findElement(By.id("login-button")).click();
 		
-		
-		/*try {
-		    Thread.sleep(3000); // wait 3 sec so the page settles
-		} catch (InterruptedException e) {
-		    e.printStackTrace();
-		}
-		System.out.println("Current URL: " + driver.getCurrentUrl());
-		System.out.println("Contains 'locked out' text: " + driver.getPageSource().contains("locked out"));
-		*/
-		//Wait for the error message element to appear
+				//Wait for the error message element to appear
 		
 		WebDriverWait wait = new WebDriverWait(driver, 10);
         WebElement errorMsg = wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector("h3[data-test='error']")));
